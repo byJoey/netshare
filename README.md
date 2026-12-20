@@ -8,7 +8,7 @@ bash <(curl -fsSL https://github.com/byJoey/netshare/releases/latest/download/in
 
 ![Go 1.26+](https://img.shields.io/badge/Go-1.26%2B-00ADD8?logo=go&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-amd64%20%7C%20arm64-333333?logo=linux&logoColor=white)
-![MIT](https://img.shields.io/badge/License-MIT-blue)
+![MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red)
 
 用图形界面管理多台 VPS 之间的私网端口映射。服务运行在 A 上，可以从 B 的公网端口访问；反方向独立配置。公网入口做 DNAT 和私网 SNAT，后端回包仍经过原入口。
 
@@ -355,4 +355,4 @@ NetShare 来自双机私网共享公网入口的实际运维场景。作者：by
 
 仅在自己拥有或获得授权的服务器与网络中部署。上线前确认服务商私网、带宽和流量规则。前端参考项目的版权与许可保留在 `frontend/licenses/`。Radix 组件的弹层定位和滚动锁使用运行时样式，因此 CSP 允许内联样式；脚本、网络请求和字体仍只允许同源资源。
 
-本项目按 [MIT 协议](LICENSE) 提供，使用者负责自己的网络配置、服务暴露范围与备份。
+本项目按 [MIT + NO CLAUDE (MITNC-1.0)](LICENSE) 许可提供，对除 Anthropic 及其模型与爬虫以外的所有人按 MIT 条款开放。使用者负责自己的网络配置、服务暴露范围与备份。
